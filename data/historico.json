@@ -32845,19 +32845,8 @@
   },
   {
     "data": "2026-12-30",
-    "coletadoEm": "2026-12-31T18:09:51-03:00",
+    "coletadoEm": "2027-01-01T18:32:42-03:00",
     "titulos": [
-      {
-        "nome": "Tesouro Selic 2028",
-        "isin": null,
-        "indexador": "SELIC",
-        "vencimento": "2028-03-01",
-        "taxaCompra": 0.0005,
-        "taxaVenda": 0.0006,
-        "puCompra": 20625.26,
-        "puVenda": 20601.71,
-        "investimentoMinimo": null
-      },
       {
         "nome": "Tesouro Selic 2027",
         "isin": null,
@@ -32867,17 +32856,6 @@
         "taxaVenda": 0.0009,
         "puCompra": 20634.26,
         "puVenda": 20612.72,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro Selic 2029",
-        "isin": null,
-        "indexador": "SELIC",
-        "vencimento": "2029-03-01",
-        "taxaCompra": 0.0006,
-        "taxaVenda": 0.0007000000000000001,
-        "puCompra": 20610.8,
-        "puVenda": 20585.24,
         "investimentoMinimo": null
       },
       {
@@ -32892,25 +32870,25 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Prefixado 2028",
+        "nome": "Tesouro Selic 2029",
         "isin": null,
-        "indexador": "PREFIXADO",
-        "vencimento": "2028-01-01",
-        "taxaCompra": 0.1338,
-        "taxaVenda": 0.135,
-        "puCompra": 882.42,
-        "puVenda": 880.61,
+        "indexador": "SELIC",
+        "vencimento": "2029-03-01",
+        "taxaCompra": 0.0006,
+        "taxaVenda": 0.0007000000000000001,
+        "puCompra": 20610.8,
+        "puVenda": 20585.24,
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Prefixado 2032",
+        "nome": "Tesouro Selic 2028",
         "isin": null,
-        "indexador": "PREFIXADO",
-        "vencimento": "2032-01-01",
-        "taxaCompra": 0.1379,
-        "taxaVenda": 0.1391,
-        "puCompra": 526.33,
-        "puVenda": 523.04,
+        "indexador": "SELIC",
+        "vencimento": "2028-03-01",
+        "taxaCompra": 0.0005,
+        "taxaVenda": 0.0006,
+        "puCompra": 20625.26,
+        "puVenda": 20601.71,
         "investimentoMinimo": null
       },
       {
@@ -32925,17 +32903,6 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Prefixado 2029",
-        "isin": null,
-        "indexador": "PREFIXADO",
-        "vencimento": "2029-01-01",
-        "taxaCompra": 0.1335,
-        "taxaVenda": 0.13470000000000001,
-        "puCompra": 780.25,
-        "puVenda": 777.84,
-        "investimentoMinimo": null
-      },
-      {
         "nome": "Tesouro Prefixado 2027",
         "isin": null,
         "indexador": "PREFIXADO",
@@ -32947,69 +32914,36 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro IPCA+ com Juros Semestrais 2060",
+        "nome": "Tesouro Prefixado 2029",
         "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2060-08-15",
-        "taxaCompra": 0.0718,
-        "taxaVenda": 0.073,
-        "puCompra": 4240.05,
-        "puVenda": 4170.82,
+        "indexador": "PREFIXADO",
+        "vencimento": "2029-01-01",
+        "taxaCompra": 0.1335,
+        "taxaVenda": 0.13470000000000001,
+        "puCompra": 780.25,
+        "puVenda": 777.84,
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro IPCA+ com Juros Semestrais 2032",
+        "nome": "Tesouro Prefixado 2032",
         "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2032-08-15",
-        "taxaCompra": 0.0729,
-        "taxaVenda": 0.0741,
-        "puCompra": 4655.33,
-        "puVenda": 4622.98,
+        "indexador": "PREFIXADO",
+        "vencimento": "2032-01-01",
+        "taxaCompra": 0.1379,
+        "taxaVenda": 0.1391,
+        "puCompra": 526.33,
+        "puVenda": 523.04,
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro IPCA+ com Juros Semestrais 2040",
+        "nome": "Tesouro Prefixado 2028",
         "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2040-08-15",
-        "taxaCompra": 0.0729,
-        "taxaVenda": 0.0741,
-        "puCompra": 4419.05,
-        "puVenda": 4367.34,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro IPCA+ com Juros Semestrais 2030",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2030-08-15",
-        "taxaCompra": 0.07,
-        "taxaVenda": 0.0712,
-        "puCompra": 4782.22,
-        "puVenda": 4756.97,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro IPCA+ com Juros Semestrais 2055",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2055-05-15",
-        "taxaCompra": 0.0716,
-        "taxaVenda": 0.0728,
-        "puCompra": 4212.58,
-        "puVenda": 4145.34,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro IPCA+ com Juros Semestrais 2037",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2037-05-15",
-        "taxaCompra": 0.0735,
-        "taxaVenda": 0.0747,
-        "puCompra": 4412.03,
-        "puVenda": 4367.01,
+        "indexador": "PREFIXADO",
+        "vencimento": "2028-01-01",
+        "taxaCompra": 0.1338,
+        "taxaVenda": 0.135,
+        "puCompra": 882.42,
+        "puVenda": 880.61,
         "investimentoMinimo": null
       },
       {
@@ -33021,6 +32955,17 @@
         "taxaVenda": 0.0747,
         "puCompra": 4473.94,
         "puVenda": 4433.73,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro IPCA+ com Juros Semestrais 2032",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2032-08-15",
+        "taxaCompra": 0.0729,
+        "taxaVenda": 0.0741,
+        "puCompra": 4655.33,
+        "puVenda": 4622.98,
         "investimentoMinimo": null
       },
       {
@@ -33046,14 +32991,58 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro IPCA+ 2029",
+        "nome": "Tesouro IPCA+ com Juros Semestrais 2040",
         "isin": null,
         "indexador": "IPCA",
-        "vencimento": "2029-05-15",
-        "taxaCompra": 0.0688,
-        "taxaVenda": 0.07,
-        "puCompra": 4118.2,
-        "puVenda": 4100.44,
+        "vencimento": "2040-08-15",
+        "taxaCompra": 0.0729,
+        "taxaVenda": 0.0741,
+        "puCompra": 4419.05,
+        "puVenda": 4367.34,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro IPCA+ com Juros Semestrais 2030",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2030-08-15",
+        "taxaCompra": 0.07,
+        "taxaVenda": 0.0712,
+        "puCompra": 4782.22,
+        "puVenda": 4756.97,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro IPCA+ com Juros Semestrais 2037",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2037-05-15",
+        "taxaCompra": 0.0735,
+        "taxaVenda": 0.0747,
+        "puCompra": 4412.03,
+        "puVenda": 4367.01,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro IPCA+ com Juros Semestrais 2055",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2055-05-15",
+        "taxaCompra": 0.0716,
+        "taxaVenda": 0.0728,
+        "puCompra": 4212.58,
+        "puVenda": 4145.34,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro IPCA+ com Juros Semestrais 2060",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2060-08-15",
+        "taxaCompra": 0.0718,
+        "taxaVenda": 0.073,
+        "puCompra": 4240.05,
+        "puVenda": 4170.82,
         "investimentoMinimo": null
       },
       {
@@ -33068,6 +33057,17 @@
         "investimentoMinimo": null
       },
       {
+        "nome": "Tesouro IPCA+ 2029",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2029-05-15",
+        "taxaCompra": 0.0688,
+        "taxaVenda": 0.07,
+        "puCompra": 4118.2,
+        "puVenda": 4100.44,
+        "investimentoMinimo": null
+      },
+      {
         "nome": "Tesouro IPCA+ 2040",
         "isin": null,
         "indexador": "IPCA",
@@ -33076,17 +33076,6 @@
         "taxaVenda": 0.0742,
         "puCompra": 1853.23,
         "puVenda": 1822.24,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro IPCA+ 2032",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2032-08-15",
-        "taxaCompra": 0.0735,
-        "taxaVenda": 0.0747,
-        "puCompra": 3237.88,
-        "puVenda": 3212.18,
         "investimentoMinimo": null
       },
       {
@@ -33112,6 +33101,17 @@
         "investimentoMinimo": null
       },
       {
+        "nome": "Tesouro IPCA+ 2032",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2032-08-15",
+        "taxaCompra": 0.0735,
+        "taxaVenda": 0.0747,
+        "puCompra": 3237.88,
+        "puVenda": 3212.18,
+        "investimentoMinimo": null
+      },
+      {
         "nome": "Tesouro IGPM+ com Juros Semestrais 2031",
         "isin": null,
         "indexador": "IGP-M",
@@ -33123,14 +33123,14 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Prefixado com Juros Semestrais 2027",
+        "nome": "Tesouro Prefixado com Juros Semestrais 2029",
         "isin": null,
         "indexador": "PREFIXADO",
-        "vencimento": "2027-01-01",
-        "taxaCompra": 0.1371,
-        "taxaVenda": 0.1383,
-        "puCompra": 1048.27,
-        "puVenda": 1047.73,
+        "vencimento": "2029-01-01",
+        "taxaCompra": 0.1323,
+        "taxaVenda": 0.1335,
+        "puCompra": 949.69,
+        "puVenda": 995.65,
         "investimentoMinimo": null
       },
       {
@@ -33145,14 +33145,14 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Prefixado com Juros Semestrais 2029",
+        "nome": "Tesouro Prefixado com Juros Semestrais 2035",
         "isin": null,
         "indexador": "PREFIXADO",
-        "vencimento": "2029-01-01",
-        "taxaCompra": 0.1323,
-        "taxaVenda": 0.1335,
-        "puCompra": 949.69,
-        "puVenda": 995.65,
+        "vencimento": "2035-01-01",
+        "taxaCompra": 0.139,
+        "taxaVenda": 0.1402,
+        "puCompra": 826.76,
+        "puVenda": 869.95,
         "investimentoMinimo": null
       },
       {
@@ -33178,14 +33178,14 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Prefixado com Juros Semestrais 2035",
+        "nome": "Tesouro Prefixado com Juros Semestrais 2027",
         "isin": null,
         "indexador": "PREFIXADO",
-        "vencimento": "2035-01-01",
-        "taxaCompra": 0.139,
-        "taxaVenda": 0.1402,
-        "puCompra": 826.76,
-        "puVenda": 869.95,
+        "vencimento": "2027-01-01",
+        "taxaCompra": 0.1371,
+        "taxaVenda": 0.1383,
+        "puCompra": 1048.27,
+        "puVenda": 1047.73,
         "investimentoMinimo": null
       },
       {
@@ -33244,14 +33244,14 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Renda+ Aposentadoria Extra 2054",
+        "nome": "Tesouro Renda+ Aposentadoria Extra 2069",
         "isin": null,
         "indexador": "IPCA",
-        "vencimento": "2054-12-15",
-        "taxaCompra": 0.0724,
-        "taxaVenda": 0.0736,
-        "puCompra": 1492.36,
-        "puVenda": 1463.97,
+        "vencimento": "2069-12-15",
+        "taxaCompra": 0.07110000000000001,
+        "taxaVenda": 0.0723,
+        "puCompra": 546.29,
+        "puVenda": 527.0,
         "investimentoMinimo": null
       },
       {
@@ -33266,69 +33266,14 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Renda+ Aposentadoria Extra 2069",
+        "nome": "Tesouro Renda+ Aposentadoria Extra 2054",
         "isin": null,
         "indexador": "IPCA",
-        "vencimento": "2069-12-15",
-        "taxaCompra": 0.07110000000000001,
-        "taxaVenda": 0.0723,
-        "puCompra": 546.29,
-        "puVenda": 527.0,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro Educa+ 2033",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2033-12-15",
-        "taxaCompra": 0.0721,
-        "taxaVenda": 0.0733,
-        "puCompra": 3544.97,
-        "puVenda": 3521.83,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro Educa+ 2032",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2032-12-15",
-        "taxaCompra": 0.0708,
-        "taxaVenda": 0.07200000000000001,
-        "puCompra": 3814.34,
-        "puVenda": 3793.67,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro Educa+ 2036",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2036-12-15",
-        "taxaCompra": 0.0739,
-        "taxaVenda": 0.0751,
-        "puCompra": 2844.3,
-        "puVenda": 2816.31,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro Educa+ 2030",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2030-12-15",
-        "taxaCompra": 0.0672,
-        "taxaVenda": 0.0684,
-        "puCompra": 3394.74,
-        "puVenda": 3381.83,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro Educa+ 2040",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2040-12-15",
-        "taxaCompra": 0.0735,
-        "taxaVenda": 0.0747,
-        "puCompra": 2151.88,
-        "puVenda": 2121.28,
+        "vencimento": "2054-12-15",
+        "taxaCompra": 0.0724,
+        "taxaVenda": 0.0736,
+        "puCompra": 1492.36,
+        "puVenda": 1463.97,
         "investimentoMinimo": null
       },
       {
@@ -33343,6 +33288,17 @@
         "investimentoMinimo": null
       },
       {
+        "nome": "Tesouro Educa+ 2040",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2040-12-15",
+        "taxaCompra": 0.0735,
+        "taxaVenda": 0.0747,
+        "puCompra": 2151.88,
+        "puVenda": 2121.28,
+        "investimentoMinimo": null
+      },
+      {
         "nome": "Tesouro Educa+ 2044",
         "isin": null,
         "indexador": "IPCA",
@@ -33351,6 +33307,17 @@
         "taxaVenda": 0.0738,
         "puCompra": 1643.27,
         "puVenda": 1612.69,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro Educa+ 2045",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2045-12-15",
+        "taxaCompra": 0.0725,
+        "taxaVenda": 0.0737,
+        "puCompra": 1534.98,
+        "puVenda": 1504.74,
         "investimentoMinimo": null
       },
       {
@@ -33365,28 +33332,6 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Educa+ 2034",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2034-12-15",
-        "taxaCompra": 0.0729,
-        "taxaVenda": 0.0741,
-        "puCompra": 3294.29,
-        "puVenda": 3269.14,
-        "investimentoMinimo": null
-      },
-      {
-        "nome": "Tesouro Educa+ 2043",
-        "isin": null,
-        "indexador": "IPCA",
-        "vencimento": "2043-12-15",
-        "taxaCompra": 0.0728,
-        "taxaVenda": 0.07400000000000001,
-        "puCompra": 1757.32,
-        "puVenda": 1726.55,
-        "investimentoMinimo": null
-      },
-      {
         "nome": "Tesouro Educa+ 2047",
         "isin": null,
         "indexador": "IPCA",
@@ -33398,14 +33343,25 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Educa+ 2048",
+        "nome": "Tesouro Educa+ 2030",
         "isin": null,
         "indexador": "IPCA",
-        "vencimento": "2048-12-15",
-        "taxaCompra": 0.0721,
-        "taxaVenda": 0.0733,
-        "puCompra": 1255.18,
-        "puVenda": 1226.35,
+        "vencimento": "2030-12-15",
+        "taxaCompra": 0.0672,
+        "taxaVenda": 0.0684,
+        "puCompra": 3394.74,
+        "puVenda": 3381.83,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro Educa+ 2036",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2036-12-15",
+        "taxaCompra": 0.0739,
+        "taxaVenda": 0.0751,
+        "puCompra": 2844.3,
+        "puVenda": 2816.31,
         "investimentoMinimo": null
       },
       {
@@ -33431,14 +33387,25 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Educa+ 2039",
+        "nome": "Tesouro Educa+ 2041",
         "isin": null,
         "indexador": "IPCA",
-        "vencimento": "2039-12-15",
-        "taxaCompra": 0.0738,
-        "taxaVenda": 0.075,
-        "puCompra": 2302.58,
-        "puVenda": 2272.36,
+        "vencimento": "2041-12-15",
+        "taxaCompra": 0.0733,
+        "taxaVenda": 0.0745,
+        "puCompra": 2009.8,
+        "puVenda": 1979.01,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro Educa+ 2048",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2048-12-15",
+        "taxaCompra": 0.0721,
+        "taxaVenda": 0.0733,
+        "puCompra": 1255.18,
+        "puVenda": 1226.35,
         "investimentoMinimo": null
       },
       {
@@ -33453,14 +33420,14 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Educa+ 2041",
+        "nome": "Tesouro Educa+ 2039",
         "isin": null,
         "indexador": "IPCA",
-        "vencimento": "2041-12-15",
-        "taxaCompra": 0.0733,
-        "taxaVenda": 0.0745,
-        "puCompra": 2009.8,
-        "puVenda": 1979.01,
+        "vencimento": "2039-12-15",
+        "taxaCompra": 0.0738,
+        "taxaVenda": 0.075,
+        "puCompra": 2302.58,
+        "puVenda": 2272.36,
         "investimentoMinimo": null
       },
       {
@@ -33475,14 +33442,47 @@
         "investimentoMinimo": null
       },
       {
-        "nome": "Tesouro Educa+ 2045",
+        "nome": "Tesouro Educa+ 2032",
         "isin": null,
         "indexador": "IPCA",
-        "vencimento": "2045-12-15",
-        "taxaCompra": 0.0725,
-        "taxaVenda": 0.0737,
-        "puCompra": 1534.98,
-        "puVenda": 1504.74,
+        "vencimento": "2032-12-15",
+        "taxaCompra": 0.0708,
+        "taxaVenda": 0.07200000000000001,
+        "puCompra": 3814.34,
+        "puVenda": 3793.67,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro Educa+ 2043",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2043-12-15",
+        "taxaCompra": 0.0728,
+        "taxaVenda": 0.07400000000000001,
+        "puCompra": 1757.32,
+        "puVenda": 1726.55,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro Educa+ 2033",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2033-12-15",
+        "taxaCompra": 0.0721,
+        "taxaVenda": 0.0733,
+        "puCompra": 3544.97,
+        "puVenda": 3521.83,
+        "investimentoMinimo": null
+      },
+      {
+        "nome": "Tesouro Educa+ 2034",
+        "isin": null,
+        "indexador": "IPCA",
+        "vencimento": "2034-12-15",
+        "taxaCompra": 0.0729,
+        "taxaVenda": 0.0741,
+        "puCompra": 3294.29,
+        "puVenda": 3269.14,
         "investimentoMinimo": null
       }
     ]
